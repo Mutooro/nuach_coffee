@@ -1,5 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap');
-@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
 
 *,
 *::before,
@@ -602,21 +601,10 @@ footer {
     justify-content: center;
   }
 
-  /* Stats Bar Mobile */
+  /* Stats Bar Mobile – hidden */
   .stats-bar {
-    grid-template-columns: repeat(2, 1fr);
-    padding: 40px 20px;
-    gap: 30px;
+    display: none;
   }
-
-  .stat-item {
-    border-right: none;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    padding-bottom: 15px;
-  }
-
-  .stat-item:nth-child(even) { border-right: none; }
-  .stat-item:last-child, .stat-item:nth-last-child(2) { border-bottom: none; }
 
   /* About Mobile */
   .about {
@@ -644,8 +632,6 @@ footer {
 }
 
 @media (max-width: 480px) {
-  .stats-bar { grid-template-columns: 1fr; }
-  .stat-item:nth-last-child(2) { border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
   .cta-banner h2 { font-size: 1.8rem; }
   .cta-actions { flex-direction: column; }
 }
